@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin | Bintang Rental Mobil Batam</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C81912',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#A00003',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81912',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#2C3137',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBEEF7',
+        'light-on-secondary-container': '#181C22',
+        'light-tertiary': '#004AA0',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#181C22',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D7DAE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FD',
+        'light-surface-container': '#EBEEF7',
+        'light-surface-container-high': '#E5E8F1',
+        'light-surface-container-highest': '#DFE2EB',
+        'light-on-surface': '#181C22',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C3C6CF',
+        'light-inverse-surface': '#181C22',
+        'light-inverse-on-surface': '#F0F3FD',
+        'light-inverse-primary': '#FFB4A9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col justify-between px-4 py-8" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Back Link -->
+    <div class="max-w-md w-full mx-auto">
+      <a href="../beranda/Beranda.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Website Utama</span>
+      </a>
+    </div>
+
+    <!-- Centered Auth Card -->
+    <main class="flex-1 flex items-center justify-center py-8">
+      <div class="max-w-md w-full bg-light-surface-container-lowest rounded-xl border border-light-outline-variant shadow-sm p-6 sm:p-8 flex flex-col gap-6">
+
+        <div class="flex flex-col items-center text-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxthjL6fYNKOL-0QrFv1McZW_rM1dj59eSa0THvaH2vtCtO4sOf-VIsj5I3WYJTRyhU_bzwQFYtJz5KofhJQSghVyt-SX6FRA_qRzE10AYSxu3CdMIEQwr6F6J9aazHV0TCOuXobLqPTB8-edeQvmD0tYwYjsChqu6zOAGY4oGKeOAMJOOr2Se4syhLqo2L0-NMIejTYV1qutkNvlldtvsQtVjcaMSbVTDl_x3rZyqtkdpHGYB4rX5RBs" alt="Logo Bintang Rental Mobil Batam" class="h-14 w-auto object-contain rounded-sm">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-md text-light-on-surface">Masuk Panel Admin</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Akses khusus staf operasional Bintang Rental Mobil Batam untuk mengelola armada dan pesanan.
+            </p>
+          </div>
+        </div>
+
+        <div id="login-alert" class="hidden rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-start gap-2.5" role="status">
+          <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5" aria-hidden="true">info</span>
+          <p id="login-alert-text" class="font-body text-body-md text-light-on-surface"></p>
+        </div>
+
+        <form id="admin-login-form" class="flex flex-col gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="admin-email" class="font-label text-label-md text-light-on-surface">Email Operasional</label>
+            <input id="admin-email" type="email" required value="admin@bintangrentalbatam.id" placeholder="admin@bintangrentalbatam.id" class="w-full rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md text-light-on-surface py-2.5 px-3.5 focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="admin-password" class="font-label text-label-md text-light-on-surface">Kata Sandi</label>
+            <div class="relative">
+              <input id="admin-password" type="password" required value="BintangBatam2026" placeholder="Masukkan kata sandi" class="w-full rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md text-light-on-surface py-2.5 pl-3.5 pr-11 focus:border-light-primary focus:ring-light-primary">
+              <button type="button" id="toggle-password-btn" aria-label="Tampilkan atau sembunyikan kata sandi" class="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:text-light-on-surface cursor-pointer">
+                <span id="toggle-password-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <label class="inline-flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" checked class="rounded border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface-variant">Ingat perangkat ini</span>
+            </label>
+            <button type="button" onclick="showForgotNotice()" class="font-label text-label-md text-light-primary hover:underline cursor-pointer">
+              Lupa kata sandi?
+            </button>
+          </div>
+
+          <button type="submit" class="w-full mt-2 inline-flex items-center justify-center gap-2 py-3 px-4 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span>Masuk ke Panel Admin</span>
+          </button>
+        </form>
+
+        <div class="pt-4 border-t border-light-outline-variant flex items-center justify-center gap-2 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-md">Koneksi aman · Hanya untuk tim internal</span>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer Note -->
+    <footer class="max-w-md w-full mx-auto text-center">
+      <p class="font-label text-label-md text-light-on-surface-variant">© 2026 Bintang Rental Mobil Batam</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const passwordInput = document.getElementById('admin-password');
+    const toggleBtn = document.getElementById('toggle-password-btn');
+    const toggleIcon = document.getElementById('toggle-password-icon');
+
+    toggleBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.type === 'password';
+      passwordInput.type = isPassword ? 'text' : 'password';
+      toggleIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    function showForgotNotice() {
+      const alertBox = document.getElementById('login-alert');
+      document.getElementById('login-alert-text').textContent = 'Untuk reset kata sandi, hubungi Admin Utama di Garasi Batam Centre atau WhatsApp 0812-7000-8899.';
+      alertBox.classList.remove('hidden');
+    }
+
+    document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      window.location.href = '../admin/Admin.html';
+    });
+  </script>
+
+
+</body></html>

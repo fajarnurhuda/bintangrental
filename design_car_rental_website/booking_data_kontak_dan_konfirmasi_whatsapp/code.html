@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking — Data Kontak &amp; Konfirmasi WhatsApp | Bintang Rental Mobil Batam</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C81912',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#A00003',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81912',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#2C3137',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBEEF7',
+        'light-on-secondary-container': '#181C22',
+        'light-tertiary': '#004AA0',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#181C22',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D7DAE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FD',
+        'light-surface-container': '#EBEEF7',
+        'light-surface-container-high': '#E5E8F1',
+        'light-surface-container-highest': '#DFE2EB',
+        'light-on-surface': '#181C22',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C3C6CF',
+        'light-inverse-surface': '#181C22',
+        'light-inverse-on-surface': '#F0F3FD',
+        'light-inverse-primary': '#FFB4A9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Focused Task-Flow Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <a href="../booking-jadwal/BookingJadwal.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span class="font-label text-label-md hidden sm:inline">Kembali ke Jadwal</span>
+          </a>
+
+          <a href="../beranda/Beranda.html" class="flex items-center gap-2.5 shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxthjL6fYNKOL-0QrFv1McZW_rM1dj59eSa0THvaH2vtCtO4sOf-VIsj5I3WYJTRyhU_bzwQFYtJz5KofhJQSghVyt-SX6FRA_qRzE10AYSxu3CdMIEQwr6F6J9aazHV0TCOuXobLqPTB8-edeQvmD0tYwYjsChqu6zOAGY4oGKeOAMJOOr2Se4syhLqo2L0-NMIejTYV1qutkNvlldtvsQtVjcaMSbVTDl_x3rZyqtkdpHGYB4rX5RBs" alt="Logo Bintang Rental Mobil Batam" class="h-10 w-auto object-contain rounded-sm">
+            <div class="hidden md:flex flex-col">
+              <span class="font-headline text-title-md text-light-on-surface leading-tight">Bintang Rental</span>
+              <span class="font-label text-label-md text-light-on-surface-variant">Pemesanan Online · Batam</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="hidden sm:flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">lock</span>
+            <span>Data Aman &amp; Terenkripsi</span>
+          </div>
+          <a href="https://wa.me/6281270008899" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">chat</span>
+            <span class="font-label text-label-md">Bantuan Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-8 md:py-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col gap-8">
+
+        <!-- Page Heading + Stepper (Step 1 & 2 Done, Step 3 Active) -->
+        <div class="flex flex-col gap-6">
+          <div class="flex flex-col gap-1.5">
+            <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Formulir Pemesanan Armada
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant">
+              Satu langkah lagi—lengkapi data kontak Anda dan kirim ringkasan pesanan langsung ke WhatsApp admin.
+            </p>
+          </div>
+
+          <ol aria-label="Tahapan pemesanan" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <li class="flex items-center gap-3 p-4 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+              <span class="w-8 h-8 rounded-full bg-success text-on-success font-mono text-mono-md flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-success">Langkah 1 · Selesai</span>
+                <span class="font-title text-title-md text-light-on-surface">Layanan &amp; Unit</span>
+              </div>
+            </li>
+
+            <li class="flex items-center gap-3 p-4 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+              <span class="w-8 h-8 rounded-full bg-success text-on-success font-mono text-mono-md flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-success">Langkah 2 · Selesai</span>
+                <span class="font-title text-title-md text-light-on-surface">Jadwal &amp; Lokasi</span>
+              </div>
+            </li>
+
+            <li aria-current="step" class="flex items-center gap-3 p-4 rounded-lg bg-light-surface-container-lowest border-2 border-light-primary">
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md flex items-center justify-center shrink-0">3</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-primary">Langkah 3</span>
+                <span class="font-title text-title-md text-light-on-surface">Kontak &amp; Konfirmasi</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 12-Column Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left 8 Columns: Step 3 Form + Confirmation View -->
+          <div class="lg:col-span-8 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 md:p-8">
+
+            <div id="contact-form-container" class="flex flex-col gap-6">
+              <div class="flex flex-col gap-1 pb-4 border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-on-surface">3. Data Kontak &amp; Konfirmasi WhatsApp</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Data Anda hanya digunakan untuk konfirmasi ketersediaan unit dan koordinasi penjemputan di Batam.
+                </p>
+              </div>
+
+              <form id="contact-booking-form" class="flex flex-col gap-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Nama Lengkap (Sesuai KTP)</span>
+                    <input id="bk-name" type="text" required placeholder="Contoh: Rizky Pratama" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Nomor WhatsApp Aktif</span>
+                    <input id="bk-phone" type="tel" required placeholder="0812xxxxxxxx" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface">Email (Opsional — untuk salinan invoice)</span>
+                  <input id="bk-email" type="email" placeholder="nama@email.com" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <!-- Verifikasi Dokumen (FR-043) -->
+                <fieldset class="flex flex-col gap-3 bg-light-surface-container-low p-5 rounded-md border border-light-outline-variant">
+                  <legend class="font-label text-label-lg text-light-on-surface">Verifikasi Dokumen (Khusus Lepas Kunci)</legend>
+                  <label class="flex items-start gap-2.5 cursor-pointer">
+                    <input type="radio" name="doc_method" value="Kirim foto e-KTP &amp; SIM A via WhatsApp" checked class="mt-0.5 border-light-outline-variant text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-md text-light-on-surface">Kirim foto e-KTP &amp; SIM A langsung via WhatsApp setelah klik konfirmasi</span>
+                  </label>
+                  <label class="flex items-start gap-2.5 cursor-pointer">
+                    <input type="radio" name="doc_method" value="Unggah dokumen sekarang" class="mt-0.5 border-light-outline-variant text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-md text-light-on-surface">Tunjukkan dokumen asli saat serah terima unit di Batam</span>
+                  </label>
+                </fieldset>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface">Catatan Tambahan (Opsional)</span>
+                  <textarea id="bk-notes" rows="2" placeholder="Contoh: Mohon siapkan unit dengan BBM penuh atau request kursi bayi" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+                </label>
+
+                <label class="flex items-start gap-2.5 cursor-pointer">
+                  <input type="checkbox" required checked class="mt-0.5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface-variant">
+                    Saya menyetujui Syarat &amp; Ketentuan sewa mobil Bintang Rental Mobil Batam dan kebijakan perlindungan data pribadi.
+                  </span>
+                </label>
+
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+                  <a href="../booking-jadwal/BookingJadwal.html" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span class="font-label text-label-lg">Kembali</span>
+                  </a>
+
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-success text-on-success hover:opacity-95 transition-opacity duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-label text-label-lg">Konfirmasi &amp; Lanjutkan di WhatsApp</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Confirmation View (shown after submit) -->
+            <div id="confirmation-view" class="hidden flex-col gap-6 text-center items-center py-6">
+              <div class="w-16 h-16 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-display-lg" aria-hidden="true">task_alt</span>
+              </div>
+              <div class="flex flex-col gap-2 max-w-md">
+                <h2 class="font-headline text-headline-md text-light-on-surface">Ringkasan Booking Siap Dikirim!</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Klik tombol di bawah ini untuk mengirim detail pesanan ke WhatsApp admin Bintang Rental Mobil Batam.
+                </p>
+              </div>
+              <div id="confirm-details" class="w-full max-w-md bg-light-surface-container-low rounded-lg border border-light-outline-variant p-5 text-left flex flex-col gap-2 font-body text-body-md text-light-on-surface"></div>
+              <div class="flex flex-wrap items-center justify-center gap-3">
+                <a id="wa-final-btn" href="https://wa.me/6281270008899" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-success text-on-success hover:opacity-95 transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="font-label text-label-lg">Buka WhatsApp Sekarang</span>
+                </a>
+                <button type="button" onclick="editContactForm()" class="px-5 py-3 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-lg cursor-pointer">
+                  Ubah Data
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right 4 Columns: Sticky Summary & Price Estimator -->
+          <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-md p-6 flex flex-col gap-5">
+            <h2 class="font-title text-title-md text-light-on-surface pb-3 border-b border-light-outline-variant">
+              Ringkasan &amp; Estimasi Biaya
+            </h2>
+
+            <div class="flex items-center gap-3.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6-3wJvHIopAJLAZbkiP1rrZtHIBX8dWvHnUV31DYif--7awo2Q4LQf2D95F9ef5glcA907n0kcmLGvkAX5Wav6jjQVrRL1a_4LPNRHm4d0EMQ5ll5Tvfwb2plZgQ565PK38G2WU_a_1-gJ_W7tz4Sv0FORwpoUZp33n15VHppQwuAYKD9fqaWqV27OKV-4m3rTQUOkpm9TBjwMbtdYa8ENxsJoVofE93JbE2qfM9HX7u0nwtZNy5EXzI" alt="Toyota Innova Zenix" class="w-24 h-16 object-cover rounded-md bg-light-surface-container-low shrink-0">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface">Toyota Innova Zenix</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Lepas Kunci (Self-Drive)</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2.5 pt-3 border-t border-light-outline-variant font-body text-body-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-light-on-surface-variant">Jadwal Mulai</span>
+                <span class="font-semibold text-light-on-surface tabular-nums">12 Des 2026 · 09:00</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-light-on-surface-variant">Durasi Sewa</span>
+                <span class="font-semibold text-light-on-surface">24 Jam (1 Hari)</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-light-on-surface-variant">Titik Jemput</span>
+                <span class="font-semibold text-light-on-surface text-right">Bandara Hang Nadim (BTH)</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-light-on-surface-variant">Biaya Sewa Unit</span>
+                <span class="font-semibold text-light-on-surface tabular-nums">Rp 650.000</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-light-on-surface-variant">Antar-Jemput Batam</span>
+                <span class="font-semibold text-success tabular-nums">Gratis</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-light-outline-variant flex items-baseline justify-between gap-2">
+              <span class="font-title text-title-md text-light-on-surface">Estimasi Total</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums">Rp 650.000</span>
+            </div>
+
+            <p class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low p-3 rounded-md">
+              Tanpa biaya tersembunyi. Pembayaran DP dilakukan hanya setelah admin mengonfirmasi ketersediaan unit via WhatsApp.
+            </p>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Minimal Task-Flow Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-6">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <p class="font-label text-label-md text-light-on-surface-variant">© 2026 Bintang Rental Mobil Batam. Layanan 24 Jam.</p>
+        <p class="font-label text-label-md text-light-on-surface-variant">WhatsApp Admin: +62 812-7000-8899</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var formContainer = document.getElementById('contact-form-container');
+      var confirmView = document.getElementById('confirmation-view');
+
+      window.editContactForm = function () {
+        confirmView.classList.add('hidden');
+        confirmView.classList.remove('flex');
+        formContainer.classList.remove('hidden');
+      };
+
+      document.getElementById('contact-booking-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('bk-name').value;
+        var phone = document.getElementById('bk-phone').value;
+        var email = document.getElementById('bk-email').value;
+        var docMethod = document.querySelector('input[name="doc_method"]:checked').value;
+        var notes = document.getElementById('bk-notes').value;
+
+        document.getElementById('confirm-details').innerHTML =
+          '<p><strong>Unit:</strong> Toyota Innova Zenix (Lepas Kunci)</p>'
+          + '<p><strong>Jadwal:</strong> 12 Des 2026 · 09:00 (24 Jam)</p>'
+          + '<p><strong>Jemput:</strong> Bandara Hang Nadim (BTH)</p>'
+          + '<p><strong>Pemesan:</strong> ' + name + ' (' + phone + ')</p>'
+          + '<p><strong>Dokumen:</strong> ' + docMethod + '</p>'
+          + '<p><strong>Estimasi Total:</strong> Rp 650.000</p>';
+
+        var msg = 'Halo Bintang Rental Mobil Batam,%0A'
+          + 'Saya ingin konfirmasi booking:%0A'
+          + '- Unit: Toyota Innova Zenix (Lepas Kunci)%0A'
+          + '- Jadwal: 12 Des 2026, 09:00 (24 Jam)%0A'
+          + '- Jemput: Bandara Hang Nadim (BTH)%0A'
+          + '- Nama: ' + encodeURIComponent(name) + '%0A'
+          + '- No. WA: ' + encodeURIComponent(phone) + '%0A'
+          + (email ? '- Email: ' + encodeURIComponent(email) + '%0A' : '')
+          + '- Verifikasi: ' + encodeURIComponent(docMethod) + '%0A'
+          + (notes ? '- Catatan: ' + encodeURIComponent(notes) + '%0A' : '')
+          + '- Estimasi Total: Rp 650.000';
+
+        document.getElementById('wa-final-btn').href = 'https://wa.me/6281270008899?text=' + msg;
+        formContainer.classList.add('hidden');
+        confirmView.classList.remove('hidden');
+        confirmView.classList.add('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>

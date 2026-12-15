@@ -1,0 +1,451 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Master Armada &amp; Spesifikasi | Bintang Rental Mobil Batam</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C81912',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#A00003',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81912',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#2C3137',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBEEF7',
+        'light-on-secondary-container': '#181C22',
+        'light-tertiary': '#004AA0',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#181C22',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D7DAE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FD',
+        'light-surface-container': '#EBEEF7',
+        'light-surface-container-high': '#E5E8F1',
+        'light-surface-container-highest': '#DFE2EB',
+        'light-on-surface': '#181C22',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C3C6CF',
+        'light-inverse-surface': '#181C22',
+        'light-inverse-on-surface': '#F0F3FD',
+        'light-inverse-primary': '#FFB4A9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Admin Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxthjL6fYNKOL-0QrFv1McZW_rM1dj59eSa0THvaH2vtCtO4sOf-VIsj5I3WYJTRyhU_bzwQFYtJz5KofhJQSghVyt-SX6FRA_qRzE10AYSxu3CdMIEQwr6F6J9aazHV0TCOuXobLqPTB8-edeQvmD0tYwYjsChqu6zOAGY4oGKeOAMJOOr2Se4syhLqo2L0-NMIejTYV1qutkNvlldtvsQtVjcaMSbVTDl_x3rZyqtkdpHGYB4rX5RBs" alt="Logo Bintang Rental Mobil Batam" class="h-10 w-auto object-contain rounded-sm">
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <span class="font-headline text-title-md text-light-on-surface leading-tight">Panel Admin</span>
+              <span class="px-2 py-0.5 rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm">Operasional</span>
+            </div>
+            <span class="font-label text-label-md text-light-on-surface-variant">Bintang Rental Mobil Batam</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">verified_user</span>
+            <span>Admin Batam Centre</span>
+          </span>
+          <a href="../beranda/Beranda.html" aria-label="Lihat Website" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            <span class="hidden sm:inline">Lihat Website</span>
+          </a>
+          <a href="../admin-login/AdminLogin.html" aria-label="Keluar" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span class="hidden sm:inline">Keluar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-8">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col gap-8">
+
+        <!-- Toast Feedback Banner -->
+        <div id="admin-toast" class="hidden rounded-md bg-success-container text-on-success-container border border-success px-4 py-3 flex items-center justify-between gap-3" role="status" aria-live="polite">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span id="admin-toast-text" class="font-label text-label-lg">Perubahan berhasil disimpan.</span>
+          </div>
+          <button type="button" onclick="hideToast()" class="font-label text-label-md underline cursor-pointer">Tutup</button>
+        </div>
+
+        <!-- Admin Workspace: Sidebar + Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+          <!-- Left Module Navigation -->
+          <aside class="lg:col-span-3 bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-3 flex lg:flex-col gap-1 overflow-x-auto" aria-label="Menu Master Panel Admin">
+            <a href="../admin/Admin.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+              <span>Booking Masuk (5)</span>
+            </a>
+            <a href="../admin-armada/AdminArmada.html" aria-current="page" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg bg-light-primary/10 text-light-primary font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_car</span>
+              <span>Master Armada &amp; Spek</span>
+            </a>
+            <a href="../admin-harga/AdminHarga.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+              <span>Master Daftar Harga</span>
+            </a>
+            <a href="../admin-layanan/AdminLayanan.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+              <span>Master Layanan</span>
+            </a>
+            <a href="../admin-blokir/AdminBlokir.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_busy</span>
+              <span>Blokir Tanggal</span>
+            </a>
+            <a href="../admin-faq-syarat/AdminFaqSyarat.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+              <span>Master FAQ &amp; Syarat</span>
+            </a>
+            <a href="../admin-konten/AdminKonten.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">article</span>
+              <span>Panduan Wisata &amp; Testimoni</span>
+            </a>
+            <a href="../admin-kontak/AdminKontak.html" class="shrink-0 flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span>Master Kontak &amp; Lokasi</span>
+            </a>
+          </aside>
+
+          <!-- Right Content: Master Armada & Spesifikasi -->
+          <section class="lg:col-span-9 min-w-0 flex flex-col gap-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h1 class="font-headline text-headline-md text-light-on-surface">Master Armada &amp; Spesifikasi</h1>
+                <p class="font-body text-body-md text-light-on-surface-variant">Kelola seluruh 8 tipe unit, kapasitas penumpang, transmisi, bahan bakar, bagasi, fitur, dan status aktif.</p>
+              </div>
+              <button type="button" onclick="openFleetModal()" class="self-start inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                <span>Tambah Unit Baru</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbl2SQHbNPSSoJkv9AAyCAOlkOYxMU0jzp3tcQwmda3WwTh6vjlYa6oXpYc_w7J-SpbT3upRVcs3ZFuWXp1jf4rans1a2Cp4PcImzBC8XBptEZr-bUDWGGCQcz96Lvx-Xj8abpoXNK9hGSyKb4L5M8zMPYObsv2JP7ujB3NyfoWocVfAg8O6TJA6q_bTSKtyoPxy5WU5PbH9aKQX_EWcC-H1DC97VuFnLD7lx6r6NV75g" alt="Honda Brio RS" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Honda Brio RS</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">City Car · 5 Kursi · Matic · Bensin · 2 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: AC Digital, USB, Bluetooth Audio</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 280.000 / 24j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Honda Brio RS&#39;, &#39;City Car&#39;, 5, &#39;Matic&#39;, &#39;Bensin&#39;, &#39;2 Koper&#39;, &#39;AC Digital, USB, Bluetooth Audio&#39;, 280000, 450000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhCZuBkO6HUy9rjN9Paw5pgnS23aOsFHw388lKyAon2vlRWZ-8kOUaPqHObQJFdt4XzqNwgvj-cQ1I-muMIg6Vq2Ay6QMwOkJ1DrB1Ttg4LpjTGr4MW7j9s8JAAYklorV7z3LkyPdGZ6fMzu9g4TkqqPz1g64nP_QhmdMkEJUXPjwOfWvMVUqfQrHR2aj4Qn-PUwHOjDxMlVDs17DuLbfQTZ7XS_6mQ3gMc7Fa6f4wRFal5Q" alt="Toyota Avanza Veloz" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Toyota Avanza Veloz</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">MPV · 7 Kursi · Matic · Bensin · 3 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Double Blower, Kamera Mundur, USB</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 350.000 / 24j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Toyota Avanza Veloz&#39;, &#39;MPV&#39;, 7, &#39;Matic&#39;, &#39;Bensin&#39;, &#39;3 Koper&#39;, &#39;Double Blower, Kamera Mundur, USB&#39;, 350000, 550000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbYyXPKqzeHYFMoGfcAwUBfWmstovl8BGHXdWcrKtEOMzeArP38icvGNCkGocnioWx5ZODDfWmXvXDsFMjvX6vV46rWNzwE6Qe9CChnBVlEr2KskdPYEfkIg6B-7ucGS88hschLB9JPQvJPiuUWYb1njHcANZJz4vwrUq0f_m2USKcQTiS1__vYLDZkzBzT7wlxol6Y1Q-yX_Kodpdns3zMenZh_OVvijOV10__8P_YP3W9xY" alt="Mitsubishi Xpander" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Mitsubishi Xpander</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">MPV · 7 Kursi · Matic · Bensin · 3 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Cruise Control, AC Double, Layar Sentuh</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 380.000 / 24j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Mitsubishi Xpander&#39;, &#39;MPV&#39;, 7, &#39;Matic&#39;, &#39;Bensin&#39;, &#39;3 Koper&#39;, &#39;Cruise Control, AC Double, Layar Sentuh&#39;, 380000, 580000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6-3wJvHIopAJLAZbkiP1rrZtHIBX8dWvHnUV31DYif--7awo2Q4LQf2D95F9ef5glcA907n0kcmLGvkAX5Wav6jjQVrRL1a_4LPNRHm4d0EMQ5ll5Tvfwb2plZgQ565PK38G2WU_a_1-gJ_W7tz4Sv0FORwpoUZp33n15VHppQwuAYKD9fqaWqV27OKV-4m3rTQUOkpm9TBjwMbtdYa8ENxsJoVofE93JbE2qfM9HX7u0nwtZNy5EXzI" alt="Toyota Innova Zenix" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Toyota Innova Zenix</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">MPV Bisnis · 7 Kursi · Matic · Bensin · 4 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Captain Seat, Apple CarPlay, USB-C</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 650.000 / 24j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Toyota Innova Zenix&#39;, &#39;MPV Bisnis&#39;, 7, &#39;Matic&#39;, &#39;Bensin&#39;, &#39;4 Koper&#39;, &#39;Captain Seat, Apple CarPlay, USB-C&#39;, 650000, 800000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAblNpQCVGZeJ6FWuW_5sI3rbouHZR6i0tKNVtAASGd4V2p6nhzw2Xbe_BHwEpxeQrDN9UzgrQ1dpTct7gJWGQVDjCOr5LCtKrZjW0n3Qyo3whGJOD7mpx_JxQI8aOmQ4sXGOQvSzY8WOzuKlhvjfM3tWGgZVQrR4O60-2Zs5q4ex_H4a5SRCqs7gJhmCQPig6OJOxodJmm0Ym00r6gWObYCBCH3HEyYYx1HqyjDMoqa6XMfhCR" alt="Toyota Fortuner VRZ" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Toyota Fortuner VRZ</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Terbatas</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">SUV Eksekutif · 7 Kursi · Matic · Diesel · 4 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Jok Kulit, Kamera 360, Power Backdoor</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 1.100.000 / 24j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Toyota Fortuner VRZ&#39;, &#39;SUV Eksekutif&#39;, 7, &#39;Matic&#39;, &#39;Diesel&#39;, &#39;4 Koper&#39;, &#39;Jok Kulit, Kamera 360, Power Backdoor&#39;, 1100000, 1250000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgnvufOy_U7bRzSYfjmOZCppKVTDTvkpKDhC0sbQeM8XyPwZ8Jg6OeXheWZPt1tmV-sYvL0ph3mW6ryb0wxkqNMgBieyisiRljc3RlAg2lVpauA5F0St0wzpKYBrkCZStGBy-PCFf_xhmFq5UiVOlUvjecfLAmRUFBLLsIBLtIANHm_lnXMpU06kFVLdXdcbuIXLhLlpbQyEXoyqnkPImZHj7klXOdab7dC8ORpbjPoAcZ" alt="Toyota Hiace Premio" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Toyota Hiace Premio</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">Van Wisata · 14 Kursi · Manual · Diesel · 10 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Kabin Lega, AC Plafon, Mikrofon Wisata</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 1.250.000 / 12j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Toyota Hiace Premio&#39;, &#39;Van Wisata&#39;, 14, &#39;Manual&#39;, &#39;Diesel&#39;, &#39;10 Koper&#39;, &#39;Kabin Lega, AC Plafon, Mikrofon&#39;, 0, 1250000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_m-ZHqwcm-4wBzN-oHjPsGR53Q1YgYxwXAMyQ-DFfDDJfSFNQc2oHclRZL8qRg2N8zB1e9KjdiqLKpaffnqmTLmVOjbRbdmplnb0p2d21sCu1jYPyJwP9NkSLCJfp5rSAR44zzh5rVlqLdJ1dNOucBes1omETz_a3r8PWpptGxZOvnlAqlmjIlz4wVYJ04acgPkOO9NigqkK5L58YD_2Hlg8CrQzH-pTywKzZxhTxemoLHWk" alt="Toyota Alphard Transformer" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Toyota Alphard Transformer</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">Premium VIP · 7 Kursi · Matic · Bensin · 4 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Pilot Seat, Sunroof, Audio JBL</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 2.500.000 / 12j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Toyota Alphard Transformer&#39;, &#39;Premium VIP&#39;, 7, &#39;Matic&#39;, &#39;Bensin&#39;, &#39;4 Koper&#39;, &#39;Pilot Seat, Sunroof, Audio JBL&#39;, 0, 2500000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+
+              <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden flex flex-col justify-between">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdBCdckr0NaJLsUq1OwiMgyFg9021YgZM_Kni4fFqZ8eFuCjOxtHfz-_3gEvskHXABPvPB87Yf9_WROXVuqZ-zwAgpHaPYvgpdJ-s3qWpdbJ6Tkv6vSUwC6cAT4FviEybALEgXfPlXh35weiUemdlZXrbN_p2YI28FwvxXtxNi05GTbaBxozRQvVugdtvsZm69OWOu4NnRJOiQXHqKW4xU9zeJSOdH3JUi6dA33EmHtRg" alt="Toyota Raize GR Sport" class="w-full aspect-[16/10] object-cover bg-light-surface-container-low">
+                  <div class="p-4 flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <h2 class="font-title text-title-md text-light-on-surface">Toyota Raize GR Sport</h2>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant">Compact SUV · 5 Kursi · Matic · Bensin · 2 Koper</p>
+                    <p class="font-label text-label-md text-light-on-surface-variant">Fitur: Turbo, Paddle Shift, Apple CarPlay</p>
+                    <p class="font-mono text-mono-md text-light-primary tabular-nums pt-1">Mulai Rp 375.000 / 24j</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-4">
+                  <button type="button" onclick="openFleetModal(&#39;Toyota Raize GR Sport&#39;, &#39;Compact SUV&#39;, 5, &#39;Matic&#39;, &#39;Bensin&#39;, &#39;2 Koper&#39;, &#39;Turbo, Paddle Shift, Apple CarPlay&#39;, 375000, 550000)" class="w-full py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container font-label text-label-md text-light-on-surface cursor-pointer">Edit Spek &amp; Tarif</button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Edit / Add Fleet & Specs Modal -->
+    <div id="fleet-modal" class="hidden fixed inset-0 z-50 bg-light-inverse-surface/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="fleet-modal-title">
+      <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant shadow-xl max-w-lg w-full p-6 flex flex-col gap-4">
+        <div class="flex items-center justify-between gap-3 pb-3 border-b border-light-outline-variant">
+          <h3 id="fleet-modal-title" class="font-headline text-headline-sm text-light-on-surface">Edit Armada &amp; Spesifikasi</h3>
+          <button type="button" onclick="closeFleetModal()" aria-label="Tutup modal" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form onsubmit="event.preventDefault(); closeFleetModal(); showToast(&#39;Data armada dan spesifikasi berhasil diperbarui.&#39;);" class="flex flex-col gap-3.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1">
+              <label for="fleet-name" class="font-label text-label-md text-light-on-surface">Nama Unit</label>
+              <input id="fleet-name" type="text" required value="Toyota Avanza Veloz" class="rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="fleet-type" class="font-label text-label-md text-light-on-surface">Tipe</label>
+              <input id="fleet-type" type="text" required value="MPV" class="rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="fleet-seats" class="font-label text-label-md text-light-on-surface">Kapasitas Kursi</label>
+              <input id="fleet-seats" type="number" required value="7" class="rounded border border-light-outline bg-light-surface-container-lowest font-mono text-mono-md py-2 px-3">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="fleet-trans" class="font-label text-label-md text-light-on-surface">Transmisi</label>
+              <input id="fleet-trans" type="text" required value="Matic" class="rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="fleet-fuel" class="font-label text-label-md text-light-on-surface">Bahan Bakar</label>
+              <input id="fleet-fuel" type="text" required value="Bensin" class="rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="fleet-luggage" class="font-label text-label-md text-light-on-surface">Kapasitas Bagasi</label>
+              <input id="fleet-luggage" type="text" required value="3 Koper" class="rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="fleet-features" class="font-label text-label-md text-light-on-surface">Fitur Utama</label>
+            <input id="fleet-features" type="text" value="Double Blower, Kamera Mundur, USB" class="rounded border border-light-outline bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg cursor-pointer">
+            Simpan Perubahan
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function showToast(msg) {
+      document.getElementById('admin-toast-text').textContent = msg;
+      document.getElementById('admin-toast').classList.remove('hidden');
+    }
+    function hideToast() {
+      document.getElementById('admin-toast').classList.add('hidden');
+    }
+    function openFleetModal(name, type, seats, trans, fuel, luggage, features) {
+      document.getElementById('fleet-modal-title').textContent = name ? 'Edit Armada & Spek: ' + name : 'Tambah Unit Armada Baru';
+      document.getElementById('fleet-name').value = name || '';
+      document.getElementById('fleet-type').value = type || 'MPV';
+      document.getElementById('fleet-seats').value = seats || 7;
+      document.getElementById('fleet-trans').value = trans || 'Matic';
+      document.getElementById('fleet-fuel').value = fuel || 'Bensin';
+      document.getElementById('fleet-luggage').value = luggage || '3 Koper';
+      document.getElementById('fleet-features').value = features || '';
+      document.getElementById('fleet-modal').classList.remove('hidden');
+    }
+    function closeFleetModal() {
+      document.getElementById('fleet-modal').classList.add('hidden');
+    }
+  </script>
+
+
+</body></html>
