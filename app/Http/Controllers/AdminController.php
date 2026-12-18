@@ -19,6 +19,7 @@ use App\Models\TrustStatistic;
 use App\Models\Vehicle;
 use App\Models\VehicleImage;
 use App\Models\VehiclePricing;
+use App\Support\FrontendData;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Str;
